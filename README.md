@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Youssef Ahmed 👋
 
-<!--
-**youssefahmed2017/youssefahmed2017** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python Developer and creator of **cozy-kit**.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### cozy-kit [PyPI Package]
+
+![cozy-kit-logo](https://raw.githubusercontent.com/youssefahmed2017/cozy-kit/main/cozy-logo.png)
+
+
+A cozy collection of Python utilities and tools.
+
+* PyPI: https://pypi.org/project/cozy-kit/
+* GitHub: https://github.com/youssefahmed2017/cozy-kit
+* Homepage: https://cozykit-home.vercel.app
+* Documentation: https://cozy-docs.vercel.app
+
+### cozy-kit Plugins (Beta)
+
+A plugin ecosystem for cozy-kit that allows developers to extend the package with custom functionality.
+
+* GitHub: https://github.com/youssefahmed2017/cozy-kit-plugins
+
+## Stats
+
+* 11K+ PyPI downloads
+* Open-source maintainer
+* Actively developing cozy-kit
+
+## About Me
+
+I am a Python developer and open-source enthusiast.
+
+My biggest project so far is **cozy-kit**, which has grown to over **11,000 downloads** on PyPI.
+
+I learned Python through the *100 Days of Code* Udemy course and continue building projects to improve my skills and contribute to the Python community.
