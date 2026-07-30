@@ -30,8 +30,9 @@ A plugin ecosystem for cozy-kit that allows developers to extend the package wit
 
 ### Cozy TUI [PyPI Package] [Framework]
 
-A lightweight framework to create TUIs.
-Provides simple Widgets to create simple TUIs. No advanced CSS or advanced things.
+A lightweight but powerful cross-platform TUI 
+framework with 40+ widgets, flex layout, reactive 
+state, and app.every() — without the CSS complexity like what Textual does.
 
 * PyPI: https://pypi.org/project/cozy-tui
 * GitHub: https://github.com/youssefahmed2017/cozy_tui
@@ -41,6 +42,13 @@ Provides simple Widgets to create simple TUIs. No advanced CSS or advanced thing
 A cozy terminal aquarium where your fish have names, memories, dreams, friendships, and a life that goes on whether you're watching or not.
 It's TUI is cross-platform since it uses Cozy TUI, however not all of it is cross-platform.
 
+### YoTerm [Terminal Emulator] [GPU-Accelerated]
+A GPU-accelerated terminal emulator built from scratch in Python.
+Renders glyphs as instanced quads on the GPU via ModernGL, with a full VT/ANSI/OSC parser, native clipboard support, video playback inside the terminal, 
+and its own custom OSC protocol (`ESC]YT;<command>;<arguments>`).
+
+* GitHub: https://github.com/youssefahmed2017/YoTerm
+
 GitHub: github.com/youssefahmed2017/TermQuarium
 Website: termquarium.vercel.app
 
@@ -48,7 +56,10 @@ Website: termquarium.vercel.app
 
 I am a Python developer and open-source enthusiast.
 
-My biggest project so far is **cozy-kit**, which has grown to over **11,000 downloads** on PyPI.
+I build and maintain the Cozy ecosystem — 
+a growing collection of Python tools including 
+cozy-kit (11K+ downloads), Cozy TUI, YoTerm, 
+and TermQuarium.
 
 I learned Python through the *100 Days of Code* Udemy course and continue building projects to improve my skills and contribute to the Python community.
 
