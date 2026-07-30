@@ -37,6 +37,13 @@ Provides simple Widgets to create simple TUIs. No advanced CSS or advanced thing
 * GitHub: https://github.com/youssefahmed2017/cozy_tui
 * Documentation (Via README.md): https://github.com/youssefahmed2017/cozy_tui/blob/master/README.md
 
+### TermQuarium [Game] [Terminal] [Windows-Only]
+A cozy terminal aquarium where your fish have names, memories, dreams, friendships, and a life that goes on whether you're watching or not.
+It's TUI is cross-platform since it uses Cozy TUI, however not all of it is cross-platform.
+
+GitHub: github.com/youssefahmed2017/TermQuarium
+Website: termquarium.vercel.app
+
 ## About Me
 
 I am a Python developer and open-source enthusiast.
@@ -45,7 +52,6 @@ My biggest project so far is **cozy-kit**, which has grown to over **11,000 down
 
 I learned Python through the *100 Days of Code* Udemy course and continue building projects to improve my skills and contribute to the Python community.
 
-### About to meet the penguin 🐧
-I am a Windows user, but I tried Linux Mint and it was fantastic.
-I just need some time to backup my things, and my new home shall be the penguin 🐧
+Don't forget to consider that I'm a... 🐧🐧🐧 LINUX USER 🐧🐧🐧
+
 
