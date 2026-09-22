@@ -1,33 +1,7 @@
 # Hi, I'm Youssef Ahmed 👋
 
-Python Developer and creator of **cozy-kit**.
-
+Python Dev and now some other langs like rust and C!
 ## Projects
-
-### cozy-kit [PyPI Package]
-
-![cozy-kit-logo](https://raw.githubusercontent.com/youssefahmed2017/cozy-kit/main/cozy-logo.png)
-
-
-A cozy collection of Python utilities and tools.
-
-* PyPI: https://pypi.org/project/cozy-kit/
-* GitHub: https://github.com/youssefahmed2017/cozy-kit
-* Homepage: https://cozykit-home.vercel.app
-* Documentation: https://cozy-docs.vercel.app
-
-### cozy-kit Plugins [Beta] [From cozy-kit]
-
-A plugin ecosystem for cozy-kit that allows developers to extend the package with custom functionality.
-
-* GitHub: https://github.com/youssefahmed2017/cozy-kit-plugins
-
-## cozy-kit Stats
-
-* 11K+ PyPI downloads
-* Open-source maintainer
-* Actively developing cozy-kit
-
 ### Cozy TUI [PyPI Package] [Framework]
 
 A lightweight but powerful cross-platform TUI 
@@ -63,6 +37,6 @@ and TermQuarium.
 
 I learned Python through the *100 Days of Code* Udemy course and continue building projects to improve my skills and contribute to the Python community.
 
-Don't forget to consider that I'm a... 🐧🐧🐧 LINUX USER 🐧🐧🐧
+Don't forget to consider that I'm a... 🐧🐧🐧 (arch) LINUX USER 🐧🐧🐧
 
 
