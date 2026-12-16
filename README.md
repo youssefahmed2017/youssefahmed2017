@@ -30,12 +30,12 @@ A CLI to create, list, rename, add files to, and delete your projects, with Pyth
 * GitHub: [youssefahmed2017/proj-manager](https://github.com/youssefahmed2017/proj-manager)
 * Website: [proj-manager-eight.vercel.app](https://proj-manager-eight.vercel.app)
 
-### UMake Design [Design System]
+### Liqe-Liquid [Liquid Glass Web Framework]
 
 A public design system for studying how layout, motion, and materials work together, with the Floura draft and a live preview of the Liqe-Liquid material.
 
-* GitHub: [youssefahmed2017/UMake-Design](https://github.com/youssefahmed2017/UMake-Design)
-* Website: [youssefahmed2017.github.io/UMake-Design](https://youssefahmed2017.github.io/UMake-Design/)
+* GitHub: [youssefahmed2017/liqe-liquid](https://github.com/youssefahmed2017/liqe-liquid)
+* Website: [youssefahmed2017.github.io/Liqe-Liquid](https://youssefahmed2017.github.io/Liqe-Liquid/)
 
 ### Cozy TUI [PyPI Package] [Framework]
 
