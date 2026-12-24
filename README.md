@@ -7,7 +7,7 @@ Python Dev and now some other langs like rust and C!
 Turn a cheap USB numpad into a Stream Deck-style control pad on Linux and Windows: each key can open apps, control OBS, run a macro, and follow per-app profiles and layers, all set up in a window with no code.
 
 * GitHub: [youssefahmed2017/numpad-control](https://github.com/youssefahmed2017/numpad-control)
-* Website: [numpad.ahmedabdou.net](https://numpad.ahmedabdou.net)
+* Website: [numpad.youssefcoder.dev](https://numpad.youssefcoder.dev)
 
 ### MEGA SNAKE [Game]
 
@@ -35,7 +35,7 @@ A CLI to create, list, rename, add files to, and delete your projects, with Pyth
 A public design system for studying how layout, motion, and materials work together, with the Floura draft and a live preview of the Liqe-Liquid material.
 
 * GitHub: [youssefahmed2017/liqe-liquid](https://github.com/youssefahmed2017/liqe-liquid)
-* Website: [youssefahmed2017.github.io/Liqe-Liquid](https://youssefahmed2017.github.io/Liqe-Liquid/)
+* Website: [youssefcoder.dev/Liqe-Liquid](https://youssefcoder.dev/Liqe-Liquid/)
 
 ### Cozy TUI [PyPI Package] [Framework]
 
