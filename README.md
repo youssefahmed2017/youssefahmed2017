@@ -14,14 +14,14 @@ Turn a cheap USB numpad into a Stream Deck-style control pad on Linux and Window
 Snake with way too many features: nine game modes, chaos events, a roguelite perk mode, gamepad support, and LAN or online multiplayer for up to four players.
 
 * GitHub: [youssefahmed2017/mega-snake](https://github.com/youssefahmed2017/mega-snake)
-* Website: [mega-snake-game.vercel.app](https://mega-snake-game.vercel.app)
+* Website: [mega-snake.youssefcoder.dev](https://mega-snake.youssefcoder.dev)
 
 ### TermQuarium [Game] [Terminal]
 
 A cozy terminal aquarium where your fish have names, memories, dreams, friendships, and a life that goes on whether you're watching or not.
 
 * GitHub: [youssefahmed2017/TermQuarium](https://github.com/youssefahmed2017/TermQuarium)
-* Website: [termquarium.vercel.app](https://termquarium.vercel.app)
+* Website: [termquarium.youssefcoder.dev](https://termquarium.youssefcoder.dev)
 
 ### proj-manager [CLI]
 
